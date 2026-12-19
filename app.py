@@ -3,22 +3,20 @@ from groq import Groq
 
 st.set_page_config(page_title = "myapp_llm", layout = "centered")
 
-st.title("AI Interview Assisstant")
+st.title("AI Interview Assistant")
 
-st.caption("Launched by Pradeep s")
+st.caption("Launched by pradeep s")
 
-st.caption("This appliaction gives you question")
+st.caption("This application generates Questions and answers for interviews")
 
-role = st.selectbox("JOb role", ["Python Developer", "ML Developer", "Data Analyst", "Software Engineering", "Devops Engineer", "Network Engineer"])
-
-role = st.selectbox("Difficulty level", ["Beginner", "Intermediate", "Advanced"])
+role = st.selectbox("Job role", ["Python Developer", "ML Developer", "Data Analyst", "Software Engineering", "Devops Engineer", "Network Engineer"])
 
 difficulty = st.selectbox("Difficulty level", ["Beginner", "Intermediate", "Advanced"])
 
-mymodel = st.selectbox("model", ["openai/gpt-oss-120b","openai/gpt-oss-20b","qwen/qwen3.8-27b"])
+model = st.selectbox("Model", ["qwen/qwen3.8-27b", "openai/gpt-oss-20b", "openai/gpt-oss-120b"])
 
 key = st.secrets['GROQ_API_KEY']
 
-prompt = "Give 5 Frequently asked Interview Question with Answers for the job role" + role + "with" + difficulty + "difficulty level"
+prompt = "give 5 frequently asked interview questions with answers for the job role"  + " with " + difficulty + "difficulty level"
 
 client = Groq(api_key = key)
