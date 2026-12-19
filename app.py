@@ -75,7 +75,7 @@ elif section == "Profile":
 
   st.sidebar.divider()
 
-  st.sidebar.subheader("🎓 Academic Information")
+  st.sidebar.subheader(" Academic Information")
 
   st.sidebar.write("**Name:** Pradeep S")
   st.sidebar.write("**USN:** 1SV24AI031")
@@ -217,7 +217,7 @@ elif section == "Profile":
 
   st.sidebar.info("My Vision: To build innovative, intelligent and scalable AI technologies that transform finance and everyday life.")
 
-  st.sidebar.caption("Rahul G © 2026")
+  st.sidebar.caption("Pradeep S © 2026")
 
 
 st.subheader("Interview Settings")
