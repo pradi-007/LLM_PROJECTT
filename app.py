@@ -3,7 +3,7 @@ from groq import Groq
 
 st.set_page_config(page_title = "myapp_llm" , layout = "centered")
 st.title("AI Interview Assistant")
-st.caption("Launched by Rahul G")
+st.caption("Launched by Pradeep S")
 st.caption("This application generates Questions and answers for interviews")
 
 st.sidebar.title("Navigation")
@@ -61,7 +61,7 @@ elif section == "Profile":
 
   st.sidebar.header(" Developer Profile")
 
-  st.sidebar.subheader("Rahul G")
+  st.sidebar.subheader("Pradeep S")
 
   st.sidebar.write("Aspiring AI Engineer | Machine Learning Enthusiast | FinTech Developer")
 
@@ -77,7 +77,7 @@ elif section == "Profile":
 
   st.sidebar.subheader("🎓 Academic Information")
 
-  st.sidebar.write("**Name:** Rahul G")
+  st.sidebar.write("**Name:** Pradeep S")
   st.sidebar.write("**USN:** 1SV24AI031")
   st.sidebar.write("**CGPA:** 8.5")
   st.sidebar.write("**College:** Shridevi Institute of Engineering and Technology")
