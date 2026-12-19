@@ -4,10 +4,10 @@ st.set_page_config(page_title = "myapp_llm" , layout = "centered")
 st.title("AI Interview Assistant")
 st.caption("Launched by Pradeep S")
 st.caption("This application generates Questions and answers for interviews")
-with st.sidebar.expander("ℹ️ Page Info"):
+with st.sidebar.expander(" Page Info"):
   st.write("AI Interview Assistant")
   st.write("This application generates interview questions and answers using Generative AI.")
-with st.sidebar.expander("👤 Profile"):
+with st.sidebar.expander(" Profile"):
   st.write("Name: Pradeep S")
   st.write("Course: B.E. AIML")
   st.write("Year: 3rd Year")
