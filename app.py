@@ -10,3 +10,5 @@ st.caption("Launched by Pradeep s")
 st.caption("This appliaction gives you question")
 
 role = st.selectbox("JOb role", ["Python Developer", "ML Developer", "Data Analyst", "Software Engineering", "Devops Engineer", "Network Engineer"])
+
+role = st.selectbox("Difficulty level", ["Beginner", "Intermediate", "Advanced"])
