@@ -17,7 +17,7 @@ mymodel = st.selectbox("Model", ["qwen/qwen3.8-27b", "openai/gpt-oss-20b", "open
 
 key = st.secrets['GROQ_API_KEY']
 
-prompt = "give 5 frequently asked interview questions with answers for the job role"  + " with " + difficulty + "difficulty level"
+prompt = "give 5 frequently asked interview questions with answers for the job role" + role + " with " + difficulty + "difficulty level"
 
 client = Groq(api_key = key)
 
