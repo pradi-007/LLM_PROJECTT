@@ -15,6 +15,6 @@ role = st.selectbox("Difficulty level", ["Beginner", "Intermediate", "Advanced"]
 
 difficulty = st.selectbox("Difficulty level", ["Beginner", "Intermediate", "Advanced"])
 
-model = st.selectbox("Model, "qwen/qwen3.8-27b", "openai/gpt-oss-20b", "openai/gpt-oss-120b"])
+model = st.selectbox("model", ["openai/gpt-oss-120b","openai/gpt-oss-20b","qwen/qwen3.8-27b"])
 
 key = st.secrets['GROQ_API_KEY']
