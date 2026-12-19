@@ -8,7 +8,7 @@ with st.sidebar.expander("ℹ️ Page Info"):
   st.write("AI Interview Assistant")
   st.write("This application generates interview questions and answers using Generative AI.")
 with st.sidebar.expander("👤 Profile"):
-  st.write("Name: Rahul G")
+  st.write("Name: Pradeep S")
   st.write("Course: B.E. AIML")
   st.write("Year: 3rd Year")
   st.write("College: SIET, Tumakuru")
