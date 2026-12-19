@@ -15,6 +15,8 @@ difficulty = st.selectbox("Difficulty level", ["Beginner", "Intermediate", "Adva
 
 model = st.selectbox("Model", ["qwen/qwen3.8-27b", "openai/gpt-oss-20b", "openai/gpt-oss-120b"])
 
+num_questions = st.slider("Number of Questions",min_value=1,max_value=20,value=5,step=1)
+
 key = st.secrets['GROQ_API_KEY']
 
 prompt = "give 5 frequently asked interview questions with answers for the job role" + role + " with " + difficulty + "difficulty level"
@@ -37,3 +39,4 @@ if st.button("Generate"):
   )
   st.write(response.choices[0].message.content)
   st.caption("powered by github and streamlit")
+
