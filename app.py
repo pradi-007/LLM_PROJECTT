@@ -37,3 +37,4 @@ if st.button("Generate"):
   )
   st.write(response.choices[0].message.content)
   st.caption("powered by github and streamlit")
+  
